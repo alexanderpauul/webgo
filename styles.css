@@ -1,0 +1,158 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr 300px;
+    grid-template-rows: 60px 1fr;
+    height: 100vh;
+}
+
+.top-nav {
+    grid-column: 1 / 4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.search-bar input {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 8px 15px;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.nav-links a.active {
+    font-weight: bold;
+}
+
+.user-actions .notification-bell {
+    /* Add styles for your bell icon */
+}
+
+.left-sidebar, .right-sidebar {
+    background-color: #fff;
+    padding: 20px;
+}
+
+.menu a {
+    display: block;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.main-content {
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.post-editor {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.post-editor textarea {
+    width: 100%;
+    border: none;
+    resize: none;
+    height: 80px;
+}
+
+.editor-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.post {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.post-body p {
+    margin: 0 0 10px;
+}
+
+.file-attachment {
+    display: flex;
+    align-items: center;
+    background-color: #f7f7f7;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.file-icon {
+    /* Style for a generic file icon */
+    margin-right: 10px;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.community-page {
+    grid-column: 1 / 4;
+}
+
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.community-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.community-item span {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.community-item button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.faqs-page {
+    grid-column: 1 / 4;
+}
+
+.faq-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.faq-item h3 {
+    margin-top: 0;
+}
